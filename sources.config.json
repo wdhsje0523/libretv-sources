@@ -1,0 +1,21 @@
+{
+  "name": "我的合规订阅源",
+  "note": "仅登记本人拥有或已获得内容授权的 API / M3U 地址；请勿填入第三方未授权采集站。",
+  "sources": [
+    {
+      "name": "示例：自建媒体库接口（请替换后把 enabled 改为 true）",
+      "url": "https://example.com/api.php/provide/vod",
+      "detail": "https://example.com",
+      "isAdult": false,
+      "enabled": false
+    }
+  ],
+  "liveSources": [
+    {
+      "name": "示例：自建直播列表（请替换后把 enabled 改为 true）",
+      "url": "https://example.com/live.m3u",
+      "epg": "",
+      "enabled": false
+    }
+  ]
+}
