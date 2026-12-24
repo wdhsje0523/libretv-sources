@@ -1,5 +1,5 @@
 {
-  "name": "LibreTV 自动源列表（2026-12-24 06:55 UTC 实测）",
+  "name": "LibreTV 自动源列表（2026-12-24 07:12 UTC 实测）",
   "version": 3,
   "sources": [
     {
@@ -163,11 +163,6 @@
       "isAdult": false
     },
     {
-      "name": "360资源(镜像)",
-      "url": "https://360zyzz.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
       "name": "精品X",
       "url": "https://www.jingpinx.com/api.php/provide/vod",
       "isAdult": false
@@ -213,6 +208,11 @@
       "isAdult": false
     },
     {
+      "name": "360资源(镜像)",
+      "url": "https://360zyzz.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
       "name": "优质",
       "url": "https://api.yyzy-tv.vip/inc/apijson.php",
       "isAdult": false
@@ -230,6 +230,11 @@
     {
       "name": "百度云",
       "url": "https://api.apibdzy.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "艾旦",
+      "url": "https://lovedan.net/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -339,7 +344,7 @@
     },
     {
       "name": "小鸡",
-      "url": "https://api.xiaojizy.live/provide/vod",
+      "url": "https://api.xiaojizy.live/provide/vod/",
       "isAdult": true
     },
     {
