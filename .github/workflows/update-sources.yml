@@ -22,7 +22,7 @@ permissions:
 
 env:
   # ── 只需改下面两行 ────────────────────────────────────────
-  GITEE_USER: "wdhsje0523"                  # 改成你的 Gitee 用户名
+  GITEE_USER: "caixinrui"                  # 改成你的 Gitee 用户名
   GITEE_REPO: "libretv-sources"          # 改成你的 Gitee 公开仓库名
   # ─────────────────────────────────────────────────────────
   # 直播源镜像地址：构建时写进订阅的 liveSources
